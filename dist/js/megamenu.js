@@ -241,6 +241,12 @@ module.exports = [
         title: "Kudos recognition",
         url: "https://kudos.opensuse.org",
       },
+      {
+        id: "build-image",
+        icon: `<svg width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5l2.404.961L10.404 2zm3.564 1.426L5.596 5 8 5.961 14.154 3.5zm3.25 1.7-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464z"/></svg>`,
+        title: "Build your own image",
+        url: "https://build.opensuse.org/image_templates",
+      },
     ],
   },
   {
@@ -451,7 +457,7 @@ module.exports={
     "mail-lists": "Mailinglister",
     "irc-channels": "IRC-kanaler",
     "social-media": "Socialemedier",
-    "opensuse-universe": "openSUSE Universe",
+    "opensuse-universe": "openSUSE Universet",
     "main-site": "Hovedside",
     "telegram-group": "Telegram-gruppe",
     "telegram-group-url": "https://t.me/opensuseusers",
@@ -547,7 +553,8 @@ module.exports={
   "other": "Other",
   "guide-unofficial": "Guide (unofficial)",
   "mirrors": "Mirrors",
-  "lizards": "Lizards"
+  "lizards": "Lizards",
+  "build-image": "Build your own image"
 }
 
 },{}],8:[function(require,module,exports){
@@ -808,7 +815,7 @@ module.exports={
     "wiki": "Wiki",
     "wiki-url": "https://ja.opensuse.org/",
     "forum": "フォーラム",
-    "forum-url": "https://forum.geeko.jp/",
+    "forum-url": "https://forums.opensuse.org",
     "development": "開発",
     "development-document": "文書",
     "development-document-url": "https://ja.opensuse.org/Portal:%E9%96%8B%E7%99%BA",
